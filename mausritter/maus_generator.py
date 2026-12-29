@@ -9,6 +9,7 @@ from mouse_attributes import (
     names_first,
     names_last,
     negative_traits,
+    neutral_traits,
     physical_details,
     positive_traits,
 )
@@ -28,6 +29,7 @@ def roll_attribute():
 class character:
     def __init__(self):
         self.flaw = choice(negative_traits)
+        self.neutral = choice(neutral_traits)
         self.virtue = choice(positive_traits)
         self.birthsign = choice(birthsigns)
         self.first_name = choice(names_first)
@@ -38,7 +40,7 @@ class character:
         self.dexterity = roll_attribute()
         self.willpower = roll_attribute()
         self.background = backgrounds.get(str(self.hp) + str(self.pips))
-        self.coat = f"{choice(coat_patterns)} {choice(coat_colors)}."
+        self.coat = f"{choice(coat_patterns)} {choice(coat_colors)}"
         self.detail = choice(physical_details)
 
     def display_character(self):
@@ -74,6 +76,7 @@ Location:
 |items|{self.background.get('item_a')} and/or {self.background.get('item_b')}|
 |birthsign|{self.birthsign}|
 |virtue|{self.virtue}|
+|trait|{self.neutral}|
 |flaw|{self.flaw}|
 
 Notes: 
