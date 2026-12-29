@@ -968,7 +968,7 @@ mausritter_races = [
     "rabbit",
 ]
 
-birthsign = [
+birthsigns = [
     "Star (brave/reckless)",
     "Wheel (industrious/unimaginative)",
     "Acorn (inquisitive/stubborn)",
@@ -977,7 +977,7 @@ birthsign = [
     "Mother (nurturing/worrying)",
 ]
 
-coat_color = [
+coat_colors = [
     "chcolate",
     "black",
     "white",
@@ -986,7 +986,7 @@ coat_color = [
     "blue",
 ]
 
-coat_pattern = [
+coat_patterns = [
     "solid",
     "brindle",
     "patchy",
@@ -995,7 +995,7 @@ coat_pattern = [
     "flecked",
 ]
 
-physical_detail = [
+physical_details = [
     "scarred body",
     "corpulent body",
     "skeletal body",
